@@ -45,4 +45,4 @@ If you have another repo containing a plugin with an example you'd like to add a
 1. Go to the `plugins` folder and `git clone` your repo with your example there
 1. Go inside your project's folder
 1. Delete the `.git` folder
-1. Do the proper changes to adapt your plugin to follow the [conventions of this repository](https://github.com/WordPress/block-development-examples/wiki/06-Conventions-for-examples)
+1. Do the proper changes to adapt your plugin to follow the [conventions of this repository](https://github.com/WordPress/block-development-examples/wiki/Conventions-for-examples)

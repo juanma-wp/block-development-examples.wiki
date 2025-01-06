@@ -1,5 +1,4 @@
-> [!IMPORTANT]
-> [Share your ideas](https://github.com/juanma-wp/block-development-examples/discussions/new?category=examples-ideas) for examples that should be on this repo or directly open a PR with [your new example](https://github.com/juanma-wp/block-development-examples/wiki/Adding-new-examples) taking into account the [conventions used in this repo](https://github.com/juanma-wp/block-development-examples/wiki/Conventions-for-examples).
+> [!IMPORTANT] > [Share your ideas](https://github.com/juanma-wp/block-development-examples/discussions/new?category=examples-ideas) for examples that should be on this repo or directly open a PR with [your new example](https://github.com/juanma-wp/block-development-examples/wiki/Adding-new-examples) taking into account the [conventions used in this repo](https://github.com/juanma-wp/block-development-examples/wiki/Conventions-for-examples).
 
 The folder **`plugins`** contains all the plugins that register each one of the WP Block Development Examples (block and non-block examples).
 
@@ -28,7 +27,7 @@ The way to manage the first two steps will depend on the context in which you us
 You can clone this repository and check out the examples locally.
 
 > [!WARNING]
-> Check out first the [**Prerequisites**](https://github.com/juanma-wp/block-development-examples/wiki/01-Getting-Started#prerequisites) of this repo
+> Check out first the [**Prerequisites**](https://github.com/juanma-wp/block-development-examples/wiki/Getting-Started#prerequisites) of this repo
 
 Check the [Development > Repo Commands > Dependencies](https://github.com/juanma-wp/block-development-examples/wiki/Development#dependencies) instructions for this repo to install the dependencies of this example.
 
