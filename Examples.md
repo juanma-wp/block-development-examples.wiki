@@ -1,4 +1,5 @@
-> [!IMPORTANT] > [Share your ideas](https://github.com/juanma-wp/block-development-examples/discussions/new?category=examples-ideas) for examples that should be on this repo or directly open a PR with [your new example](https://github.com/juanma-wp/block-development-examples/wiki/Adding-new-examples) taking into account the [conventions used in this repo](https://github.com/juanma-wp/block-development-examples/wiki/Conventions-for-examples).
+> [!IMPORTANT]
+> [Share your ideas](https://github.com/juanma-wp/block-development-examples/discussions/new?category=examples-ideas) for examples that should be on this repo or directly open a PR with [your new example](https://github.com/juanma-wp/block-development-examples/wiki/Adding-new-examples) taking into account the [conventions used in this repo](https://github.com/juanma-wp/block-development-examples/wiki/Conventions-for-examples).
 
 The folder **`plugins`** contains all the plugins that register each one of the WP Block Development Examples (block and non-block examples).
 
