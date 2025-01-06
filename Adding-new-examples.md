@@ -21,23 +21,6 @@ This example will create a plugin called `my-great-example-{generated-hex-code}`
 npm run create-example:new -- my-great-example --variant dynamic
 ```
 
-## Use `npm run create-example:copy` to use another example as a template
-
-This repository offers a script to create a new example using any existing example as a template.
-
-1. Run `npm run create-example:copy`
-1. Choose the example you want to use as a template for your new example
-1. Add a meaningful name for your example
-1. Add a description for your example
-1. Add tags for your example
-
-The script will handle most of the necessary modifications, so your new example follows the conventions of this repository.
-
-<details>
-  <summary><em>See an example of running <code>npm run create-example:copy</code></em></summary>
-  <img src="https://github.com/WordPress/block-development-examples/blob/trunk/_assets/cli/create-example-copy.gif">
-</details>
-
 ## Cloning an example from an external repository
 
 If you have another repo containing a plugin with an example you'd like to add as new example of this repo:
