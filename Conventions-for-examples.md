@@ -3,7 +3,7 @@ Specific conventions have been established for the examples in this repository t
 ## Example conventions
 
 > [!IMPORTANT]
-> Several examples in this repository use a <unique-hexcode> to ensure uniqueness. While this was previously a requirement for all examples, it is no longer mandatory to simplify the process of adding new examples and reduce friction.
+> Several examples in this repository use a <unique-hexcode> to ensure uniqueness. This was once a requirement for all examples, but it is now optional to simplify the process of adding new examples.
 
 ### General setup
 
